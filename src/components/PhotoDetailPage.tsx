@@ -358,14 +358,16 @@ export const PhotoDetailPage: React.FC<PhotoDetailPageProps> = ({
             </div>
           </div>
 
-          {/* Dedicated Back-of-Print Poem Card */}
+          {/* Dedicated Back-of-Print Poem Card (AI-Generated Source) */}
           <aside className="lg:col-span-5 p-7 sm:p-8 bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
             <div className="flex items-center justify-between gap-2 pb-4 mb-5 border-b border-[var(--border-subtle)] text-xs font-mono text-[var(--accent)]">
               <span className="inline-flex items-center gap-1.5 uppercase tracking-widest">
                 <Feather size={13} />
-                {isFr ? 'Poésie au dos du tirage' : 'Poem Behind the Print'}
+                {isFr ? 'Poésie au dos · Générée par IA' : 'Poem Behind the Print · AI'}
               </span>
-              <span className="text-[var(--text-muted)]">EthixAIM</span>
+              <span className="text-[var(--text-muted)]">
+                {isFr ? 'Source : IA' : 'Source: AI'}
+              </span>
             </div>
 
             <h2 className="editorial-headline text-xl sm:text-2xl font-bold text-[var(--text-strong)] mb-4">
@@ -378,9 +380,16 @@ export const PhotoDetailPage: React.FC<PhotoDetailPageProps> = ({
               ))}
             </div>
 
-            <p className="mt-6 pt-4 border-t border-[var(--border-subtle)] text-xs font-mono text-[var(--text-muted)]">
-              {location}
-            </p>
+            <div className="mt-6 pt-4 border-t border-[var(--border-subtle)] space-y-2">
+              <p className="text-xs font-mono text-[var(--text-muted)]">
+                {location} · {isFr ? 'Source du poème : IA' : 'Poem Source: AI-Generated'}
+              </p>
+              <p className="text-xs text-[var(--text-muted)] leading-relaxed">
+                {isFr
+                  ? 'Ce poème est généré par l’IA et n’est pas écrit par moi. J’aime écrire des poèmes de temps en temps chez moi, mais je ne souhaite pas encore les partager — cela peut attendre. Je publierai bientôt mes propres poésies.'
+                  : 'This poem is AI-generated and not written by me. I enjoy writing poems at home from time to time, though I am not ready to share them yet—that can wait. I will publish my own personal poetry soon.'}
+              </p>
+            </div>
           </aside>
         </div>
 

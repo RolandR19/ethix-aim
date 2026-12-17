@@ -127,10 +127,22 @@ export const BooksPage: React.FC<BooksPageProps> = ({ lang }) => {
 
           <p className="text-base sm:text-[17px] text-[var(--text-secondary)] leading-[1.8]">
             {isFr
-              ? 'Voici les livres que j’ai écrits — tous gratuits au format PDF — ainsi que ma thèse de Master rédigée sur la prévision de performance dans l’industrie du jeu vidéo.'
-              : 'Here are the books I have written—completely free in PDF format—alongside my Master’s thesis examining performance forecasting in the video game industry.'}
+              ? 'Voici les livres PDF gratuits que je partage ici ainsi que ma thèse de recherche de Master sur la prévision de performance dans l’industrie du jeu vidéo.'
+              : 'Here are the free PDF books shared on this site alongside my Master’s research thesis examining performance forecasting in the video game industry.'}
           </p>
         </header>
+
+        {/* Full Transparency Note: AI-Written PDF Books vs. Original Master's Thesis */}
+        <div className="p-5 sm:p-6 bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-2">
+          <p className="text-[11px] font-mono uppercase tracking-[0.2em] text-[var(--accent)]">
+            {isFr ? 'Transparence sur l’écriture' : 'Transparency on Authorship'}
+          </p>
+          <p className="text-sm text-[var(--text-secondary)] leading-[1.8]">
+            {isFr
+              ? 'En toute honnêteté : les livres au format PDF ci-dessous ont été écrits par des IA puis relus par moi — à l’exception bien sûr de ma thèse de recherche de Master, que j’ai réalisée et rédigée moi-même (faire écrire sa thèse de recherche par une IA serait une honte). J’apprends, j’écris déjà de mon côté de temps en temps, et je publierai bientôt mes propres livres écrits entièrement par moi-même.'
+              : 'In full honesty: the free PDF books below were written by AI and reviewed by me—except of course for my Master’s research thesis, which is my own genuine academic research (having an AI write a research thesis would be shameful). I am learning, I already write on my own from time to time, and I will soon publish books written entirely by myself.'}
+          </p>
+        </div>
 
         {/* Books Catalogue */}
         <div className="space-y-8">
@@ -153,7 +165,9 @@ export const BooksPage: React.FC<BooksPageProps> = ({ lang }) => {
                     {isFr ? book.titleFr : book.titleEn}
                   </h2>
                   <p className="mt-2 text-xs italic editorial-headline text-[var(--text-muted)]">
-                    {isFr ? 'Par EthixAIM' : 'By EthixAIM'}
+                    {isFr
+                      ? 'Écrit par IA · Relu par EthixAIM'
+                      : 'Written by AI · Reviewed by EthixAIM'}
                   </p>
                 </div>
 
@@ -223,7 +237,9 @@ export const BooksPage: React.FC<BooksPageProps> = ({ lang }) => {
                 {isFr ? 'Thèse de Master · 2025' : 'Master’s Thesis · 2025'}
               </p>
               <span className="text-[11px] font-mono text-[var(--text-muted)]">
-                {isFr ? 'Auteur : EthixAIM (anonymisé)' : 'Author: EthixAIM (anonymized)'}
+                {isFr
+                  ? 'Auteur : EthixAIM (anonymisé · Recherche personnelle, non écrite par IA)'
+                  : 'Author: EthixAIM (anonymized · Original Research, Not AI-Written)'}
               </span>
             </div>
 

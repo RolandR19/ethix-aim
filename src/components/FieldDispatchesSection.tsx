@@ -165,10 +165,23 @@ export const FieldDispatchesSection: React.FC<FieldDispatchesSectionProps> = ({
           <div className="lg:col-span-4 flex flex-col lg:items-end gap-3">
             <p className="text-sm text-[var(--text-muted)] leading-relaxed lg:text-right">
               {isFr
-                ? `Chaque photographie (${photos.length}) porte un vrai fait vérifié, un poème au dos, et peut être téléchargée librement en JPG avec la signature EthixAIM en bas.`
-                : `Each of the ${photos.length} original photographs carries a verified fact, a poem on the back, and can be downloaded as a JPG signed EthixAIM at the bottom.`}
+                ? `Mes ${photos.length} photographies sont 100 % originales et téléchargeables librement en JPG avec la signature EthixAIM en bas. Chacune porte un fait vérifié et un poème généré par IA au dos.`
+                : `All ${photos.length} photographs are 100% my own and freely downloadable as JPGs signed EthixAIM at the bottom. Each carries a verified fact and an AI-generated poem on the back.`}
             </p>
           </div>
+        </div>
+
+        {/* Poetry Transparency Note */}
+        <div className="mb-8 p-4 sm:p-5 bg-[var(--bg-canvas)] border border-[var(--border-subtle)] flex flex-col sm:flex-row sm:items-start gap-3">
+          <Feather size={16} className="text-[var(--accent)] shrink-0 mt-0.5" />
+          <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+            <span className="font-semibold text-[var(--text-strong)]">
+              {isFr ? 'Note sur les poèmes : ' : 'Note on the poems: '}
+            </span>
+            {isFr
+              ? 'Les poésies affichées au dos de mes photos sont générées par l’IA et ne sont pas écrites par moi (chaque poème porte sa source IA). J’aime écrire des poèmes de temps en temps chez moi, mais je ne souhaite pas encore les partager — cela peut attendre. Je publierai bientôt mes propres poésies écrites de ma main. Mes 103 photographies, elles, sont 100 % les miennes.'
+              : 'The poems displayed on the back of my photographs are AI-generated and not written by me (each poem is credited to AI). I enjoy writing poems at home from time to time, though I do not want to share them just yet—that can wait. I will publish my own personal poetry soon. My 103 photographs, however, are 100% my own.'}
+          </p>
         </div>
 
         {/* Region Filter Tabs + Pro Grading Toggle + Add Photo Button */}
@@ -366,14 +379,16 @@ export const FieldDispatchesSection: React.FC<FieldDispatchesSectionProps> = ({
                       </div>
                     </button>
                   ) : (
-                    /* Back of the Print: Handwritten-Style Poem */
+                    /* Back of the Print: AI-Generated Companion Poem */
                     <div className="w-full h-full p-6 sm:p-7 bg-[var(--bg-elevated)] flex flex-col justify-between">
-                      <div className="flex items-center justify-between text-[11px] font-mono text-[var(--accent)] pb-3 border-b border-[var(--border-subtle)]">
+                      <div className="flex items-center justify-between gap-2 text-[11px] font-mono text-[var(--accent)] pb-3 border-b border-[var(--border-subtle)]">
                         <span className="inline-flex items-center gap-1.5">
                           <Feather size={12} />
-                          {isFr ? 'Au dos de la photo · Poésie' : 'Back of Print · Poem'}
+                          {isFr ? 'Poème · Source : IA' : 'Poem · Source: AI'}
                         </span>
-                        <span className="text-[var(--text-muted)]">EthixAIM</span>
+                        <span className="text-[var(--text-muted)]">
+                          {isFr ? 'Généré par IA' : 'AI-Generated'}
+                        </span>
                       </div>
 
                       <div className="my-auto py-3">
@@ -387,9 +402,17 @@ export const FieldDispatchesSection: React.FC<FieldDispatchesSectionProps> = ({
                         </div>
                       </div>
 
-                      <p className="text-[11px] font-mono text-[var(--text-muted)] pt-3 border-t border-[var(--border-subtle)]">
-                        {isFr ? item.locationFr : item.locationEn}
-                      </p>
+                      <div className="pt-3 border-t border-[var(--border-subtle)] space-y-1">
+                        <p className="text-[11px] font-mono text-[var(--text-muted)]">
+                          {isFr ? item.locationFr : item.locationEn} ·{' '}
+                          {isFr ? 'Photo : EthixAIM' : 'Photo: EthixAIM'}
+                        </p>
+                        <p className="text-[11px] text-[var(--text-muted)] leading-snug">
+                          {isFr
+                            ? 'Source du poème : IA (non écrit par moi — mes propres poèmes arrivent bientôt).'
+                            : 'Poem source: AI (not written by me—my own personal poems are coming soon).'}
+                        </p>
+                      </div>
                     </div>
                   )}
                 </div>

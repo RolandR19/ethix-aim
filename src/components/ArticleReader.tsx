@@ -567,11 +567,11 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
               <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                 {article.humanWritten
                   ? isFr
-                    ? 'Rédigé à 100 % par EthixAIM sans IA. L’image d’accompagnement est un document historique connu issu d’une source fiable ; mes 103 photographies de la galerie et mes poèmes sont entièrement les miens.'
-                    : '100% written by EthixAIM without AI. The accompanying illustration is a well-known historical document from a reliable source; my 103 photographs in the gallery and my poems are entirely my own.'
+                    ? 'Rédigé à 100 % par EthixAIM sans IA. L’image d’accompagnement est un document historique connu issu d’une source fiable ; mes 103 photographies de la galerie sont entièrement les miennes (les poèmes actuels associés aux photos sont générés par IA, et je publierai bientôt mes propres poèmes).'
+                    : '100% written by EthixAIM without AI. The accompanying illustration is a well-known historical document from a reliable source; my 103 photographs in the gallery are entirely my own (current photo poems are AI-generated, and I will publish my own poetry soon).'
                   : isFr
-                    ? 'En toute honnêteté : ce dossier est un mélange entre l’IA, mes connaissances et mes recherches. Les photographies présentées ici sont des documents historiques très connus issus de sources fiables. En revanche, mes 103 photographies de la galerie et mes poèmes sont entièrement les miens.'
-                    : 'In full honesty: this dossier is a blend of AI, my own knowledge, and personal research. The photographs found here are well-known historical documents from reliable sources. By contrast, my 103 photographs in the gallery and my poems are entirely my own.'}
+                    ? 'En toute honnêteté : ce dossier est un mélange entre l’IA, mes connaissances et mes recherches. Les photographies présentées ici sont des documents historiques très connus issus de sources fiables. En revanche, mes 103 photographies de la galerie sont entièrement les miennes (les poèmes actuels des photos sont générés par IA ; mes propres poèmes écrits chez moi arriveront bientôt).'
+                    : 'In full honesty: this dossier is a blend of AI, my own knowledge, and personal research. The photographs found here are well-known historical documents from reliable sources. By contrast, my 103 photographs in the gallery are entirely my own (current photo poems are AI-generated; my own personal poetry written at home is coming soon).'}
               </p>
             </div>
           </aside>
