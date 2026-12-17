@@ -46,6 +46,7 @@ export interface Article {
   keyFacts: string[];
   sources: ArticleSource[];
   featured?: boolean;
+  humanWritten?: boolean;
 }
 
 export interface CategoryMeta {

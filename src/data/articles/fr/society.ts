@@ -1,6 +1,49 @@
 import { ArticleTranslationFr } from '../types';
 
 export const societyArticlesFr: Record<string, ArticleTranslationFr> = {
+  'soc-00': {
+    title: 'La fin de l’embauche sur place : comment cinq siècles de recrutement humain ont été remplacés par l’intelligence artificielle',
+    seoDescription: 'Article rédigé par EthixAIM sans IA : comment cinq siècles de recrutement humain — du CV de Léonard de Vinci en 1482 au CV papier déposé en main propre — ont laissé place aux filtres automatisés.',
+    keywords: ['recrutement IA', 'embauche humaine', 'CV Léonard de Vinci', 'taylorisme', 'article rédigé par un humain'],
+    standfirst: 'Rédigé par un humain, sans IA : de la lettre de Léonard de Vinci en 1482 aux portails automatisés d’aujourd’hui, comment le pont vers une rencontre en face à face s’est transformé en mur.',
+    lead: 'Quand on parle aujourd’hui d’intelligence artificielle et de travail, la plus grande crainte est simple : voir les machines prendre des emplois humains. Pourtant, lorsqu’on cherche réellement du travail, autre chose se produit bien avant même de franchir la porte d’une entreprise. L’intelligence artificielle se tient à l’entrée, cachant derrière des écrans des personnes qui conviendraient parfaitement au poste.',
+    sections: [
+      {
+        heading: '',
+        body: 'Peut-être que j’idéalise une autre époque à travers les récits de mes parents et de mes grands-parents. Nés dans les années 1960, mes parents ont commencé à travailler à seize ou vingt ans — dans les années 1980, et encore plus tôt pour mes grands-parents — à un moment où trouver un emploi signifiait descendre dans la rue avec un CV imprimé à la main. On entrait dans une boutique, un atelier ou un bureau, on tendait cette feuille de papier et on regardait quelqu’un dans les yeux. Souvent, la personne y jetait un coup d’œil, sentait votre motivation et disait : « D’accord, revenez mardi à quatorze heures. »'
+      },
+      {
+        heading: '',
+        body: 'Ce lien humain était en réalité l’esprit originel du CV. Abréviation de curriculum vitae — « parcours de vie » en latin — il a été créé par Léonard de Vinci en 1482 lorsqu’il écrivit au dirigeant de Milan pour lister ses compétences et proposer une démonstration en personne. Même lorsque les entreprises ont standardisé le format des siècles plus tard, après la Seconde Guerre mondiale, l’objectif restait identique : le papier n’était qu’un pont pour obtenir un entretien en face à face.'
+      },
+      {
+        heading: '',
+        body: 'Aujourd’hui, ce pont s’est largement transformé en mur. Bien sûr, les habitudes varient encore selon les pays et les secteurs, mais vivre ce basculement de l’intérieur rend le changement impossible à ignorer. Après avoir obtenu un Master, j’espérais trouver un poste en lien avec mes études. Quand ces portes sont restées fermées, j’ai élargi mes recherches à des métiers ne demandant pas de diplôme — non par résignation ni par mépris pour ces emplois, que je respecte pleinement, mais simplement pour gagner ma vie et avancer. Même là, entrer poliment avec un CV imprimé menait exactement à la même réponse : « Regardez notre site web, postulez en ligne, et nous vous recontacterons si nous avons besoin de vous. »'
+      },
+      {
+        heading: '',
+        body: 'Les partisans du recrutement numérique affirment souvent que les portails en ligne donnent à chacun une chance équitable, quel que soit l’endroit où l’on vit ou qui l’on connaît. En théorie, cela paraît juste. En pratique, beaucoup d’entreprises sous-traitent leurs plateformes de recrutement à des agences tierces, ajoutant un mur supplémentaire entre le candidat et le véritable employeur. Derrière ces portails se cachent des logiciels automatisés qui analysent les CV à la recherche de mots-clés précis — ce qui crée une faille évidente. Quand un système ne cherche que des mots à la mode, les mots-clés perdent leur vrai sens. On pourrait presque écrire une recette de cuisine remplie des bons mots-clés du poste et passer le filtre, tandis qu’une personne réellement qualifiée ayant décrit son expérience autrement est rejetée avant qu’un humain n’en lise un seul mot.'
+      },
+      {
+        heading: '',
+        body: 'Dans de nombreux pays occidentaux, on peut détenir un Master et rester bloqué derrière ce mur, tandis que l’IA commence aussi à absorber les tâches de début de carrière. Cela nourrit un doute silencieux que beaucoup de diplômés partagent : les études supérieures perdent-elles leur valeur, et sommes-nous remplacés — ou simplement rendus invisibles derrière des écrans ? Tout comme le taylorisme du début du XXe siècle a découpé le travail d’usine en gestes chronométrés et mécaniques au détriment du jugement humain, les algorithmes modernes de recrutement réduisent une vie entière à des mots indexables. Lorsque le recrutement est confié à des agences externes — dont certaines facturent au temps passé — faire attendre les candidats peut même devenir une partie de leur modèle économique. L’histoire invite toutefois à la prudence : malgré toute sa rigidité, le taylorisme a fini par créer une vague massive de nouveaux emplois à mesure que l’industrie grandissait — seul le temps dira quels nouveaux métiers l’intelligence artificielle pourrait faire naître.'
+      },
+      {
+        heading: '',
+        body: 'Pour les années à venir, quelques évolutions semblent probables. Parce que les filtres automatisés privilégient les mots-clés exacts plutôt que le potentiel, un Master seul risque de peser moins lourd à moins que les écoles et les employeurs ne reconstruisent des passerelles directes. Dans le même temps, lorsque tout le monde utilise l’IA pour rédiger et trier les CV, toutes les candidatures finissent par se ressembler — redonnant un réel avantage aux rencontres en face à face et au jugement humain. Enfin, à mesure qu’une nouvelle génération arrive sur le marché du travail face à ce mur numérique, les gouvernements subiront probablement une pression croissante pour encadrer le recrutement par IA et restaurer une équité élémentaire.'
+      },
+      {
+        heading: '',
+        body: 'Léonard de Vinci a écrit le premier CV pour obtenir une conversation dans la même pièce. Si l’IA sait trier le papier aujourd’hui, la vraie question devant nous est de savoir si nous garderons encore une place pour l’instant où quelqu’un vous regarde dans les yeux et vous dit : « Entrez. »'
+      }
+    ],
+    pullQuote: 'Aujourd’hui, ce pont s’est largement transformé en mur.',
+    keyFacts: [
+      'Article 100 % rédigé par un humain (EthixAIM), entièrement sans IA.',
+      'Léonard de Vinci rédigea le premier CV connu en 1482 dans une lettre au duc de Milan afin d’obtenir une démonstration en personne.',
+      'Le filtrage automatisé par mots-clés et la sous-traitance du recrutement écartent souvent des candidats qualifiés avant toute lecture humaine.'
+    ]
+  },
   'soc-01': {
     title: 'La génération Z et l’économie du « side-hustle » : regard chiffré sur les revenus numériques',
     seoDescription: 'Ce que montrent réellement les enquêtes sur l’emploi et les revenus de plateformes sur les activités secondaires de la génération Z — au-delà des captures d’écran virales.',

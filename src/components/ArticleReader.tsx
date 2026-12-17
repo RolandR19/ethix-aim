@@ -349,7 +349,13 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
                 className="font-semibold text-[var(--text-strong)]"
                 itemProp="author"
               >
-                {isFr ? 'Curiosité d’EthixAIM · Rédigé avec l’IA' : 'Curated by EthixAIM · Drafted with AI'}
+                {localizedArticle.humanWritten
+                  ? isFr
+                    ? 'Écrit par EthixAIM · 100 % Humain (Sans IA)'
+                    : 'Written by EthixAIM · 100% Human (No AI)'
+                  : isFr
+                    ? 'Curiosité d’EthixAIM · Rédigé avec l’IA'
+                    : 'Curated by EthixAIM · Drafted with AI'}
               </span>
               <span aria-hidden="true">·</span>
               <span>
@@ -422,10 +428,12 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
             </p>
 
             {localizedArticle.sections.map((section, idx) => (
-              <section key={idx} className="space-y-3 pt-2">
-                <h2 className="editorial-headline text-2xl font-bold text-[var(--text-strong)] leading-snug">
-                  {section.heading}
-                </h2>
+              <section key={idx} className={section.heading ? 'space-y-3 pt-2' : 'space-y-3'}>
+                {section.heading && (
+                  <h2 className="editorial-headline text-2xl font-bold text-[var(--text-strong)] leading-snug">
+                    {section.heading}
+                  </h2>
+                )}
                 <p>{section.body}</p>
 
                 {idx === 1 && (

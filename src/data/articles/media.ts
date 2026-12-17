@@ -7,6 +7,20 @@ export interface ArticleMedia {
 }
 
 export const ARTICLE_MEDIA: Record<string, ArticleMedia> = {
+  'soc-00': {
+    url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Da_Vinci_Vitruve_Luc_Viatour.jpg/960px-Da_Vinci_Vitruve_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
+    captionEn: 'Leonardo da Vinci’s Vitruvian Man (c. 1490)—drawn only a few years after Leonardo penned the earliest known CV in 1482 to earn a face-to-face meeting in Milan.',
+    captionFr: 'L’Homme de Vitruve de Léonard de Vinci (v. 1490) — dessiné quelques années seulement après que Léonard eut rédigé le premier CV connu en 1482 pour obtenir une rencontre en personne à Milan.',
+    credit: 'Wikimedia Commons · Leonardo da Vinci',
+    sourceUrl: 'https://en.wikipedia.org/wiki/Leonardo_da_Vinci'
+  },
+  'cul-00': {
+    url: 'https://upload.wikimedia.org/wikipedia/commons/4/42/MerryOldSanta.jpg',
+    captionEn: 'Thomas Nast’s wood engraving “Merry Old Santa Claus” (Harper’s Weekly, January 1, 1881)—showing the iconic white-bearded winter figure half a century before twentieth-century soda ad campaigns.',
+    captionFr: 'Gravure sur bois « Merry Old Santa Claus » de Thomas Nast (Harper’s Weekly, 1er janvier 1881) — montrant déjà la figure barbue emblématique un demi-siècle avant les campagnes publicitaires du XXe siècle.',
+    credit: 'Wikimedia Commons · Thomas Nast (1881)',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:MerryOldSanta.jpg'
+  },
   'hist-01': {
     url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/De_Gaulle-OWI_%28cropped%29_%28c%29%282%29.jpg/960px-De_Gaulle-OWI_%28cropped%29_%28c%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
     captionEn: 'President Charles de Gaulle speaking in public; in 1965 he famously criticized the US dollar\'s \'exorbitant privilege\' and converted French dollar reserves into physical gold.',

@@ -1,6 +1,29 @@
 import { ArticleTranslationFr } from '../types';
 
 export const cultureArticlesFr: Record<string, ArticleTranslationFr> = {
+  'cul-00': {
+    title: 'Garder Noël vivant : émerveillement d’enfance, faits avérés et regard vers l’avenir',
+    seoDescription: 'Un essai 100 % rédigé par un humain (EthixAIM, sans IA) sur la manière de garder Noël vivant en distinguant les rumeurs virales des faits historiques vérifiés.',
+    keywords: ['histoire de Noël', 'Saint Nicolas', 'Sinterklaas', 'sapin de Noël Alsace', 'Thomas Nast', 'essai humain sans IA', 'EthixAIM'],
+    standfirst: 'Pourquoi garder Noël vivant signifie transmettre la chaleur de l’enfance, distinguer les rumeurs de décembre des faits historiques et préserver son esprit intact pour l’avenir.',
+    lead: 'Il existe des traditions que l’on ne veut jamais voir disparaître parce qu’elles ont façonné notre enfance d’une douce chaleur. Je crois sincèrement que nous devons garder Noël vivant. Pour tant de personnes, ce n’est ni une mode passagère ni un débat : c’est une émotion brute, un moment où le monde semble ralentir et où l’on se sent entouré d’attention. Quand on est jeune, Noël commence bien avant le jour même. C’est l’odeur d’un gâteau qui cuit au four, de petites mains occupées à accrocher une boule un peu de travers sur le sapin, des histoires écoutées les yeux grands ouverts et cette chaleur partagée autour de la table. Faire vivre cette tradition, c’est choisir de transmettre ce qui rend les gens — et surtout les enfants — véritablement heureux.',
+    sections: [
+      {
+        heading: '',
+        body: 'Pourtant, chaque mois de décembre, Internet se remplit de rumeurs et de raccourcis viraux qui tentent de jeter une ombre sur la fête. Pour garder cette célébration vivante avec honnêteté, il est utile de distinguer ce que les gens supposent de ce que montrent réellement les faits. L’une des affirmations les plus absurdes en ligne prétend que Santa serait Satan simplement parce que les deux mots anglais partagent les mêmes lettres. En réalité, c’est une pure coïncidence de l’anglais moderne. Santa vient du néerlandais Sinterklaas, issu de saint Nicolas, un évêque du IVe siècle resté célèbre pour sa générosité, tandis que Satan vient de l’hébreu ancien et signifie l’adversaire. Partager des lettres en anglais ne crée ni origine commune ni sens caché. Un autre mythe très répandu affirme que Coca-Cola aurait inventé le Père Noël. En vérité, des figures hivernales barbues — du Father Christmas en Grande-Bretagne aux magazines illustrés et cartes postales du XIXe siècle — existaient déjà bien avant que les campagnes publicitaires du XXe siècle ne rendent une apparence emblématique familière dans le monde entier. On suppose aussi souvent que la Bible indique la date exacte de la naissance de Jésus au 25 décembre, alors que les Évangiles ne donnent aucune date ; le 25 décembre s’est imposé dans l’Antiquité tardive, au croisement des premiers calculs chrétiens et du calendrier hivernal du monde romain. De même, le sapin de Noël n’est pas un simple gadget commercial récent : faire entrer des branches ou des arbres à feuilles persistantes dans la maison en hiver puise dans d’anciennes coutumes européennes, avec des mentions écrites dès le XVIe siècle en Alsace, où la verdure hivernale symbolisait la vie qui perdure.'
+      },
+      {
+        heading: '',
+        body: 'En regardant vers l’avenir, les technologies, les villes et nos habitudes quotidiennes changeront sans aucun doute. Les générations futures poseront probablement un regard plus critique sur la surconsommation, les achats impulsifs et le gaspillage des fêtes, privilégiant des réunions plus simples, du temps précieux partagé et des cadeaux durables. Malgré cela, les enfants auront toujours besoin de repères chaleureux, d’histoires qui nourrissent l’imaginaire et de moments où les adultes ralentissent pour être vraiment présents. Garder Noël vivant demain ne signifie pas s’accrocher à de fausses rumeurs ni répéter chaque détail à l’identique : cela signifie en garder l’esprit intact. Tant qu’il y aura des enfants prêts à s’émerveiller devant une petite lumière et des adultes désireux de cultiver ces instants avec sincérité, cette tradition aura toujours sa place dans le futur.'
+      }
+    ],
+    pullQuote: 'Garder Noël vivant demain ne signifie pas s’accrocher à de fausses rumeurs ni répéter chaque détail à l’identique : cela signifie en garder l’esprit intact.',
+    keyFacts: [
+      'Santa vient du néerlandais Sinterklaas (saint Nicolas, évêque du IVe siècle), tandis que Satan vient de l’hébreu ancien (« adversaire ») : l’anagramme en anglais est un pur hasard.',
+      'La gravure « Merry Old Santa Claus » de Thomas Nast (Harper’s Weekly, 1881) et les figures antérieures de Father Christmas précèdent de plusieurs décennies les publicités du XXe siècle.',
+      'Les Évangiles ne mentionnent pas le 25 décembre ; cette date s’est fixée dans l’Antiquité tardive, et des textes attestent déjà le sapin de Noël en Alsace au XVIe siècle.'
+    ]
+  },
   'cul-01': {
     title: 'Aviation ULM : comment une réglementation agile a ouvert le ciel aux pilotes du quotidien',
     seoDescription: 'Comment les pionniers du deltaplane motorisé des années 1970 et des règles pragmatiques comme la FAA Part 103 et le cadre ULM français ont rendu le vol personnel accessible.',

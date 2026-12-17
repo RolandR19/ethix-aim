@@ -60,11 +60,11 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
   // Front page editorial lead & secondary spotlights (strictly typographic, zero images)
   const showFrontPage = selectedDesk === 'all' && !normalizedQuery;
   const leadEntry =
-    localizedArticles.find((e) => e.raw.id === 'sci-01') || localizedArticles[0];
+    localizedArticles.find((e) => e.raw.id === 'soc-00') || localizedArticles[0];
   const secondaryEntries = [
-    localizedArticles.find((e) => e.raw.id === 'hist-01') || localizedArticles[0],
-    localizedArticles.find((e) => e.raw.id === 'sci-04') || localizedArticles[1],
-    localizedArticles.find((e) => e.raw.id === 'tech-04') || localizedArticles[2]
+    localizedArticles.find((e) => e.raw.id === 'cul-00') || localizedArticles[0],
+    localizedArticles.find((e) => e.raw.id === 'hist-01') || localizedArticles[1],
+    localizedArticles.find((e) => e.raw.id === 'sci-04') || localizedArticles[2]
   ];
 
   // Group filtered articles by desk
@@ -108,8 +108,8 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
             </h2>
             <p className="text-sm sm:text-base text-[var(--text-secondary)] max-w-3xl mx-auto leading-relaxed">
               {isFr
-                ? 'En toute transparence : ces 88 dossiers illustrés d’images d’archives célèbres et légendées ont été rédigés avec l’aide de l’IA à partir de mes propres recherches et curiosités — contrairement à mes 99 photographies et mes poèmes, qui sont 100 % originaux car c’est ma passion. Explorer ces sujets m’a permis d’étendre mes connaissances, et je les partage ici avec leurs sources vérifiées pour démontrer le pouvoir de la connaissance.'
-                : 'In full transparency: these 88 files—each accompanied by a famous reference photograph and image description—were drafted with AI from my own research questions and curiosity, unlike my 99 photographs and poems, which are 100% original works driven by my passion. Exploring these topics expanded my own knowledge, and I share them here with verified sources to demonstrate the power of knowledge.'}
+                ? 'En toute transparence : ce journal rassemble mes propres essais 100 % rédigés par un humain sans IA (clairement indiqués) ainsi que mes dossiers de recherche illustrés d’images d’archives et rédigés avec l’aide de l’IA à partir de mes propres curiosités. Mes photographies et poèmes sont également 100 % originaux. Tout est partagé ici avec des sources vérifiées pour démontrer le pouvoir de la connaissance.'
+                : 'In full transparency: this journal brings together my own 100% human-written essays without AI (clearly marked) alongside research files illustrated with archival images and drafted with AI from my own curiosity. My photographs and poems are also 100% original works. Everything is shared openly with verified sources to demonstrate the power of knowledge.'}
             </p>
           </div>
 
@@ -194,9 +194,13 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
               <div className="lg:col-span-7 flex flex-col justify-between">
                 <div>
                   <p className="text-xs font-mono uppercase tracking-widest text-[var(--accent)] font-semibold mb-3">
-                    {isFr
-                      ? 'À la Une · Dossier de Recherche'
-                      : 'Front Page Lead · Research File'}
+                    {leadEntry.raw.humanWritten
+                      ? isFr
+                        ? 'À la Une · Article 100 % Humain (Sans IA)'
+                        : 'Front Page Lead · 100% Human-Written (No AI)'
+                      : isFr
+                        ? 'À la Une · Dossier de Recherche'
+                        : 'Front Page Lead · Research File'}
                   </p>
                   <button
                     type="button"
@@ -258,14 +262,14 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
 
                   <p className="text-sm text-[var(--text-secondary)] leading-relaxed mb-4">
                     {isFr
-                      ? 'Je tiens à être totalement honnête : ces textes journalistiques ont été rédigés avec l’IA à partir des questions que je me suis posées au fil de ma vie. Seules mes 102 photographies et mes poèmes sont entièrement de ma main, car la photo et la poésie sont ma véritable passion.'
-                      : 'I want to be completely honest: these journal articles were written with AI from questions I encountered in life. My 102 photographs and their poems are 100% my own original creation, because photography and poetry are my true passion.'}
+                      ? 'Je tiens à être totalement honnête : mes essais personnels portant la mention « 100 % Humain (Sans IA) », mes 102 photographies et mes poèmes sont entièrement écrits et créés de ma main. Les autres dossiers thématiques du journal ont été rédigés avec l’IA à partir de mes propres questions de recherche.'
+                      : 'I want to be completely honest: my personal essays marked “100% Human (No AI)”, my 102 photographs, and my poems are created entirely by my own hand. The other reference files in this journal were drafted with AI from questions I encountered in life.'}
                   </p>
 
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                     {isFr
-                      ? 'Travailler sur ces 88 dossiers m’a permis d’élargir considérablement ma culture générale et mon esprit critique. Je les partage gratuitement avec des sources vérifiées cliquables pour vous montrer tout le pouvoir de la connaissance.'
-                      : 'Researching these 88 files dramatically expanded my own knowledge and critical thinking. I share them openly with verified clickable sources to show everyone the true power of knowledge.'}
+                      ? `Travailler sur ces ${ALL_ARTICLES.length} dossiers m’a permis d’élargir considérablement ma culture générale et mon esprit critique. Je les partage gratuitement avec des sources vérifiées cliquables pour vous montrer tout le pouvoir de la connaissance.`
+                      : `Working across these ${ALL_ARTICLES.length} files dramatically expanded my own knowledge and critical thinking. I share them openly with verified clickable sources to show everyone the true power of knowledge.`}
                   </p>
                 </div>
 
@@ -315,6 +319,12 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
                       <p className="text-xs font-mono text-[var(--accent)] mb-2 tabular-nums">
                         {isFr ? cat.deskLabelFr : cat.deskLabelEn} ·{' '}
                         {localized.readTimeMinutes} min
+                        {raw.humanWritten && (
+                          <span className="font-semibold">
+                            {' '}
+                            · {isFr ? '100 % Humain (Sans IA)' : '100% Human (No AI)'}
+                          </span>
+                        )}
                       </p>
                       <button
                         type="button"
@@ -410,6 +420,12 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
                           <span>
                             {String(index + 1).padStart(2, '0')} ·{' '}
                             {localized.editionDate}
+                            {raw.humanWritten && (
+                              <span className="text-[var(--accent)] font-semibold">
+                                {' '}
+                                · {isFr ? '100 % Humain' : '100% Human'}
+                              </span>
+                            )}
                           </span>
                           <span>
                             {localized.readTimeMinutes} min ·{' '}

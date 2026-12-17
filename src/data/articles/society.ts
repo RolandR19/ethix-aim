@@ -2,6 +2,60 @@ import { Article } from './types';
 
 export const societyArticles: Article[] = [
   {
+    id: 'soc-00',
+    slug: 'the-end-of-the-walk-in-job-human-hiring-replaced-by-ai',
+    title: 'The End of the Walk-In Job: How Five Centuries of Human Hiring Were Replaced by Artificial Intelligence',
+    category: 'society',
+    editionDate: '2026-12-16',
+    readTimeMinutes: 4,
+    featured: true,
+    humanWritten: true,
+    seoDescription: 'Written by EthixAIM without AI: how five centuries of human hiring—from Leonardo da Vinci’s 1482 CV to walking in with printed paper—gave way to automated screening portals.',
+    keywords: ['AI hiring', 'walk-in job', 'Leonardo da Vinci CV', 'automated recruitment', 'Taylorism', 'human-written essay'],
+    standfirst: 'Written by a human, without AI: from Leonardo da Vinci’s 1482 letter to modern automated portals, how the bridge to a face-to-face meeting turned into a screen.',
+    lead: 'When people talk about artificial intelligence and work today, the biggest fear is simple: that machines are taking human jobs. Yet when you actually look for work, something else happens long before you ever step inside a workplace. Artificial intelligence is standing at the front door, hiding people who would be perfect for the job behind screens.',
+    sections: [
+      {
+        heading: '',
+        body: 'Perhaps I romanticize a different era through the stories my parents and grandparents tell me. Born in the 1960s, my parents started working at sixteen or twenty – back in the 1980s, and even earlier for my grandparents – when finding a job meant walking down the street with a printed CV in hand. You walked into a shop, a studio, or an office, handed over that piece of paper, and looked someone in the eye. Often, they glanced at it, felt your motivation, and said, «Okay, come back on Tuesday at two.»'
+      },
+      {
+        heading: '',
+        body: 'That human connection was actually the original spirit of the CV. Short for curriculum vitae – «course of life» from Latin – it was first created by Leonardo da Vinci in 1482 when he wrote to Milan’s ruler to list his skills and offer an in-person demonstration. Even when companies standardized the format centuries later after World War II, the goal stayed the same: the paper was just a bridge to earn a face-to-face meeting.'
+      },
+      {
+        heading: '',
+        body: 'Today, that bridge has largely turned into a wall. Of course, habits still vary depending on the country and the sector, yet living through this shift makes the change impossible to miss. After earning a Master’s degree, I expected to find a role linked to my studies. When those doors stayed closed, I broadened my search to jobs that do not require formal degrees – not out of giving up or looking down on the work, which I fully respect, but simply to earn a living and move forward. Even there, walking in politely with a printed CV led to the exact same answer: «Check our website, apply online, and we will reach out if we need you.»'
+      },
+      {
+        heading: '',
+        body: 'Supporters of digital hiring often say that online portals give more people a fair chance, no matter where they live or who they know. In theory, that sounds good. In practice, many companies outsource their recruitment platforms to third-party agencies, adding an extra wall between the candidate and the real employer. Behind those portals sits automated software that scans CVs for specific keywords – and that creates an obvious flaw. When a system only looks for buzzwords, keywords lose their real meaning. You could practically write a cooking recipe filled with the right job keywords and pass the filter, while a truly qualified person who described their experience differently gets rejected before a human ever reads a word.'
+      },
+      {
+        heading: '',
+        body: 'In many Western countries, you can hold a Master’s degree and still get stuck behind this wall, while AI also starts taking over entry-level tasks. It raises a quiet doubt that many graduates share: are higher studies losing their value, and are we being replaced – or simply kept invisible behind screens? Just as early-twentieth-century Taylorism broke factory work into timed, mechanical steps at the cost of human judgment, modern hiring algorithms reduce a person’s life to searchable words. When hiring is handed over to outside agencies – some of which bill for time spent – making candidates wait can even become part of their business model. Still, history adds a note of caution: for all its rigidity, Taylorism eventually created a massive wave of new jobs as industries grew – so only time will tell what new roles artificial intelligence might bring.'
+      },
+      {
+        heading: '',
+        body: 'Looking ahead, a few changes are likely in the coming years. Because automated filters favor exact keywords over potential, a Master’s degree alone will likely carry less weight unless schools and employers rebuild direct paths in. At the same time, when everyone uses AI to write and screen CVs, applications start looking the same – making face-to-face meetings and human judgment a real advantage again. Finally, as a new generation enters the job market behind this digital wall, governments will likely face growing pressure to regulate AI hiring and bring back basic fairness.'
+      },
+      {
+        heading: '',
+        body: 'Leonardo da Vinci wrote the first CV to earn a conversation in the same room. If AI can sort the paper today, the real question ahead is whether we will still make room for the moment someone looks you in the eye and says, «Come in.»'
+      }
+    ],
+    pullQuote: 'Today, that bridge has largely turned into a wall.',
+    keyFacts: [
+      '100% human-written essay by EthixAIM — crafted entirely without AI.',
+      'Leonardo da Vinci drafted the earliest known CV in 1482 in a letter to Ludovico Sforza, Duke of Milan, to earn an in-person demonstration.',
+      'Automated keyword screening and outsourced portals increasingly filter candidates before a human employer ever reads their application.'
+    ],
+    sources: [
+      { author: 'Leonardo da Vinci', title: 'Letter to Ludovico Sforza, Duke of Milan (Codex Atlanticus, fol. 1082r)', publication: 'Biblioteca Ambrosiana, Milan', year: '1482' },
+      { author: 'Frederick Winslow Taylor', title: 'The Principles of Scientific Management', publication: 'Harper & Brothers', year: '1911' }
+    ]
+  },
+  {
     id: 'soc-01',
     slug: 'gen-z-and-side-hustle-economy-data-driven-look-digital-income',
     title: 'Gen Z and the Side-Hustle Economy: A Data-Driven Look at Digital Income',
