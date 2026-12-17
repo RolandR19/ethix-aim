@@ -268,8 +268,8 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
 
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                     {isFr
-                      ? `Travailler sur ces ${ALL_ARTICLES.length} dossiers m’a permis d’élargir considérablement ma culture générale et mon esprit critique. Je les partage gratuitement avec des sources vérifiées cliquables pour vous montrer tout le pouvoir de la connaissance.`
-                      : `Working across these ${ALL_ARTICLES.length} files dramatically expanded my own knowledge and critical thinking. I share them openly with verified clickable sources to show everyone the true power of knowledge.`}
+                      ? `Expliquer des faits historiques vérifiés, regarder le présent avec lucidité et se tourner vers l’avenir : travailler sur ces ${ALL_ARTICLES.length} dossiers m’a permis de me documenter, de m’éduquer et de voir des millions de possibilités s’ouvrir grâce au pouvoir de la connaissance.`
+                      : `Explaining verified historical facts, looking clearly at the present, and turning toward the future: working across these ${ALL_ARTICLES.length} files helped me document, educate myself, and see millions of possibilities open up through the power of knowledge.`}
                   </p>
                 </div>
 

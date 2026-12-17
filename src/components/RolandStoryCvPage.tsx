@@ -268,8 +268,8 @@ export const RolandStoryCvPage: React.FC<RolandStoryCvPageProps> = ({
                   </p>
                   <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
                     {isFr
-                      ? 'Viser juste et toujours plus haut : progresser chaque jour dans le sport, la curiosité et l’attention au monde.'
-                      : 'Aim straight and aim higher—growing every day in discipline, curiosity, and attention to the world.'}
+                      ? 'Regarder ce qui est vrai dans le passé, observer le présent et se tourner vers l’avenir : documenter, s’éduquer et ouvrir des millions de possibilités en progressant chaque jour.'
+                      : 'Look honestly at what is true in the past, observe the present, and turn toward the future—documenting, educating ourselves, and opening millions of possibilities while growing every day.'}
                   </p>
                 </div>
               </div>

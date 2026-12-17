@@ -705,8 +705,8 @@ export default function App() {
 
                             <p className="text-base sm:text-[17px] text-[var(--text-secondary)] leading-[1.8] mb-3.5 max-w-xl">
                               {isFr
-                                ? 'Le fact-checking, c’est mon truc : vérifier les faits, démêler le vrai du faux et partager des sources fiables. Je me proclame vulgarisateur, fact-checker, documentariste, photographe et écrivain — mais avant tout un vulgarisateur solo, tout en sachant avec humilité qu’avant de pouvoir revendiquer ces métiers, il faut d’abord être reconnu.'
-                                : 'Fact-checking is my thing: verifying claims, separating truth from myths, and sharing reliable sources. I call myself a popularizer, fact-checker, documentarian, photographer, and writer—above all, a solo popularizer—knowing with humility that before claiming such titles as a profession, one must first earn recognition.'}
+                                ? 'Le fact-checking, c’est mon truc : expliquer les faits historiques, regarder ce qui est vrai dans le passé, observer le présent et se tourner vers l’avenir pour documenter, s’éduquer et ouvrir des millions de possibilités. Je me proclame vulgarisateur, fact-checker, documentariste, photographe et écrivain — mais avant tout un vulgarisateur solo, tout en sachant avec humilité qu’avant de pouvoir revendiquer ces métiers, il faut d’abord être reconnu.'
+                                : 'Fact-checking is my thing: explaining historical facts, looking at what is true in the past, observing the present, and looking toward the future to document, educate ourselves, and open millions of possibilities. I call myself a popularizer, fact-checker, documentarian, photographer, and writer—above all, a solo popularizer—knowing with humility that before claiming such titles as a profession, one must first earn recognition.'}
                             </p>
 
                             <p className="text-base sm:text-[17px] italic editorial-headline text-[var(--text-strong)] leading-relaxed mb-4 max-w-xl">
@@ -904,8 +904,13 @@ export default function App() {
                         </h2>
                         <p className="text-base text-[var(--text-secondary)] leading-[1.85]">
                           {isFr
-                            ? 'Le fact-checking est le fil conducteur de tout ce que je fais. Livres, documentaires, photographies téléchargeables en JPG, articles sourcés et sites d’éducation : j’explore tous les formats pour vérifier les faits et comprendre le monde sans m’enfermer dans une seule case.'
-                            : 'Fact-checking is the thread running through everything I do. Books, documentaries, downloadable JPG photographs, sourced articles, and educational websites—I work across every format to verify the facts and understand the world without locking myself in one box.'}
+                            ? 'Expliquer des faits historiques, regarder ce qui est vrai dans le passé, poser un regard lucide sur le présent et se tourner vers l’avenir : voilà comment se documenter, s’éduquer et ouvrir des millions de possibilités.'
+                            : 'Explaining historical facts, looking honestly at what is true in the past, observing the present with clear eyes, and looking toward the future: that is how we document the world, educate ourselves, and open millions of possibilities.'}
+                        </p>
+                        <p className="text-base text-[var(--text-secondary)] leading-[1.85]">
+                          {isFr
+                            ? 'Le fact-checking est le fil conducteur de tout ce que je fais. Livres, documentaires, photographies téléchargeables en JPG, articles sourcés et sites d’éducation : j’explore tous les formats pour comprendre le monde sans m’enfermer dans une seule case.'
+                            : 'Fact-checking is the thread running through everything I do. Books, documentaries, downloadable JPG photographs, sourced articles, and educational websites—I work across every format to understand the world without locking myself in one box.'}
                         </p>
                         <p className="text-sm sm:text-base text-[var(--text-primary)] leading-[1.9] pt-1">
                           <span className="font-mono text-xs text-[var(--accent)] mr-2">01</span>
