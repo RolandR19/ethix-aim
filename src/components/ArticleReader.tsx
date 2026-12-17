@@ -565,9 +565,13 @@ export const ArticleReader: React.FC<ArticleReaderProps> = ({
                 {isFr ? 'Transparence & Origine' : 'Honesty & Origin'}
               </h3>
               <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-                {isFr
-                  ? 'En toute honnêteté : les articles du Journal sont rédigés avec l’IA à partir de mes recherches et curiosités (seules mes 102 photos et mes poèmes sont 100 % originaux, par passion). Cette démarche m’a permis d’étendre mes connaissances, et je la partage ici avec ses sources vérifiées pour démontrer le pouvoir de la connaissance.'
-                  : 'In full honesty: these Journal articles are drafted with AI from my personal curiosity and research topics (my 102 photographs and poems are 100% original human creations driven by passion). Exploring these subjects expanded my own knowledge, and I share them with verified sources to demonstrate the power of knowledge.'}
+                {article.humanWritten
+                  ? isFr
+                    ? 'Rédigé à 100 % par EthixAIM sans IA. L’image d’accompagnement est un document historique connu issu d’une source fiable ; mes 103 photographies de la galerie et mes poèmes sont entièrement les miens.'
+                    : '100% written by EthixAIM without AI. The accompanying illustration is a well-known historical document from a reliable source; my 103 photographs in the gallery and my poems are entirely my own.'
+                  : isFr
+                    ? 'En toute honnêteté : ce dossier est un mélange entre l’IA, mes connaissances et mes recherches. Les photographies présentées ici sont des documents historiques très connus issus de sources fiables. En revanche, mes 103 photographies de la galerie et mes poèmes sont entièrement les miens.'
+                    : 'In full honesty: this dossier is a blend of AI, my own knowledge, and personal research. The photographs found here are well-known historical documents from reliable sources. By contrast, my 103 photographs in the gallery and my poems are entirely my own.'}
               </p>
             </div>
           </aside>

@@ -108,8 +108,8 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
             </h2>
             <p className="text-sm sm:text-base text-[var(--text-secondary)] max-w-3xl mx-auto leading-relaxed">
               {isFr
-                ? 'En toute transparence : ce journal rassemble mes propres essais 100 % rédigés par un humain sans IA (clairement indiqués) ainsi que mes dossiers de recherche illustrés d’images d’archives et rédigés avec l’aide de l’IA à partir de mes propres curiosités. Mes photographies et poèmes sont également 100 % originaux. Tout est partagé ici avec des sources vérifiées pour démontrer le pouvoir de la connaissance.'
-                : 'In full transparency: this journal brings together my own 100% human-written essays without AI (clearly marked) alongside research files illustrated with archival images and drafted with AI from my own curiosity. My photographs and poems are also 100% original works. Everything is shared openly with verified sources to demonstrate the power of knowledge.'}
+                ? 'En toute transparence : ces articles sont un mélange entre l’IA, mes propres connaissances et mes recherches. Les photographies que vous trouverez dans ces dossiers sont des documents historiques très connus issus de sources fiables. En revanche, mes 103 photographies de la galerie sont entièrement les miennes, tout comme mes poèmes.'
+                : 'In full transparency: these articles are a blend of AI and my own knowledge and research. The photographs you will find here are well-known historical documents from reliable sources. My 103 photographs in the gallery, however, are entirely my own—just like my poems.'}
             </p>
           </div>
 
@@ -262,8 +262,8 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
 
                   <p className="text-sm text-[var(--text-secondary)] leading-relaxed mb-4">
                     {isFr
-                      ? 'Je tiens à être totalement honnête : mes essais personnels portant la mention « 100 % Humain (Sans IA) », mes 102 photographies et mes poèmes sont entièrement écrits et créés de ma main. Les autres dossiers thématiques du journal ont été rédigés avec l’IA à partir de mes propres questions de recherche.'
-                      : 'I want to be completely honest: my personal essays marked “100% Human (No AI)”, my 102 photographs, and my poems are created entirely by my own hand. The other reference files in this journal were drafted with AI from questions I encountered in life.'}
+                      ? 'Je tiens à être totalement honnête : les dossiers de ce journal sont un mélange entre l’IA, mes connaissances et mes recherches, illustrés par des documents historiques très connus issus de sources fiables. En revanche, mes 103 photographies de la galerie, mes poèmes et mes essais portant la mention « 100 % Humain (Sans IA) » sont entièrement les miens.'
+                      : 'I want to be completely honest: the research files in this journal are a blend of AI, my own knowledge, and personal research, illustrated with famous historical documents from reliable sources. By contrast, my 103 photographs in the gallery, my poems, and my essays marked “100% Human (No AI)” are 100% my own.'}
                   </p>
 
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed">
@@ -471,8 +471,8 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
         <footer className="mt-16 pt-8 border-t border-[var(--border-subtle)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[var(--text-muted)]">
           <p>
             {isFr
-              ? 'Publié sur ETHIXAIM.com — articles rédigés avec l’IA à partir des curiosités d’EthixAIM pour partager le pouvoir de la connaissance (photos et poèmes 100 % originaux).'
-              : 'Published on ETHIXAIM.com — articles drafted with AI from EthixAIM’s personal curiosity to share the power of knowledge (photos & poems are 100% original).'}
+              ? 'Publié sur ETHIXAIM.com — un mélange entre l’IA, mes connaissances et mes recherches, illustré par des documents historiques connus issus de sources fiables (mes 103 photographies, mes poèmes et mes essais dédiés sont 100 % les miens).'
+              : 'Published on ETHIXAIM.com — a blend of AI, personal knowledge, and verified research illustrated with famous historical documents from reliable sources (my 103 gallery photographs, poems, and marked essays are 100% my own).'}
           </p>
           <p className="font-mono shrink-0 inline-flex items-center gap-1.5 text-[var(--accent)]">
             <CheckCircle2 size={13} />
