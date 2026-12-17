@@ -145,8 +145,8 @@ export default function App() {
       icon: Camera,
       labelFr: 'Photos',
       labelEn: 'Photos',
-      descFr: `${photos.length} photos, faits, poèmes & JPG`,
-      descEn: `${photos.length} photos, facts, poems & JPG`
+      descFr: `${photos.length} photos originales, faits vérifiés & JPG`,
+      descEn: `${photos.length} original photos, verified facts & JPG`
     },
     {
       id: 'books',
@@ -464,8 +464,8 @@ export default function App() {
     },
     {
       value: String(photos.length),
-      labelFr: `Photographies originales, faits vrais & poèmes`,
-      labelEn: `Original photographs, verified facts & poems`,
+      labelFr: `Photographies originales & faits vérifiés`,
+      labelEn: `Original photographs & verified facts`,
       targetPage: 'gallery'
     },
     {
@@ -669,8 +669,8 @@ export default function App() {
                         <span className="inline-flex items-center gap-2 text-[var(--accent)]">
                           <Compass size={14} />
                           {isFr
-                            ? 'VULGARISATEUR SOLO · PHOTOGRAPHIE · RÉCITS · EXPLORATION'
-                            : 'SOLO POPULARIZER · PHOTOGRAPHY · WRITING · EXPLORATION'}
+                            ? 'FACT-CHECKING · VULGARISATEUR SOLO · PHOTOGRAPHIE · EXPLORATION'
+                            : 'FACT-CHECKING · SOLO POPULARIZER · PHOTOGRAPHY · EXPLORATION'}
                         </span>
                         <span className="inline-flex items-center gap-1.5 tabular-nums">
                           <MapPin size={13} className="text-[var(--accent)]" />
@@ -705,8 +705,8 @@ export default function App() {
 
                             <p className="text-base sm:text-[17px] text-[var(--text-secondary)] leading-[1.8] mb-3.5 max-w-xl">
                               {isFr
-                                ? 'Je me proclame vulgarisateur, documentariste, photographe et écrivain — mais avant tout un vulgarisateur solo. Je réalise seul mes photographies, récits, documentaires et sites d’éducation, tout en sachant avec humilité qu’avant de pouvoir revendiquer ces métiers, il faut d’abord être reconnu.'
-                                : 'I call myself a popularizer, documentarian, photographer, and writer—above all, a solo popularizer. I make my own photographs, essays, documentaries, and educational sites independently, knowing with humility that before claiming such titles as a profession, one must first earn recognition.'}
+                                ? 'Le fact-checking, c’est mon truc : vérifier les faits, démêler le vrai du faux et partager des sources fiables. Je me proclame vulgarisateur, fact-checker, documentariste, photographe et écrivain — mais avant tout un vulgarisateur solo, tout en sachant avec humilité qu’avant de pouvoir revendiquer ces métiers, il faut d’abord être reconnu.'
+                                : 'Fact-checking is my thing: verifying claims, separating truth from myths, and sharing reliable sources. I call myself a popularizer, fact-checker, documentarian, photographer, and writer—above all, a solo popularizer—knowing with humility that before claiming such titles as a profession, one must first earn recognition.'}
                             </p>
 
                             <p className="text-base sm:text-[17px] italic editorial-headline text-[var(--text-strong)] leading-relaxed mb-4 max-w-xl">
@@ -884,7 +884,7 @@ export default function App() {
                       {/* Pure Written Editorial Text — Zero Buttons */}
                       <div className="max-w-3xl pb-12 border-b border-[var(--border-subtle)] space-y-5">
                         <p className="text-[11px] font-mono uppercase tracking-[0.2em] text-[var(--accent)]">
-                          {isFr ? 'Vulgarisateur Solo · Maker de Vérité' : 'Solo Popularizer · Maker of Truth'}
+                          {isFr ? 'Fact-Checking · Vulgarisateur Solo' : 'Fact-Checking · Solo Popularizer'}
                         </p>
                         <h2
                           id="portal-heading"
@@ -904,8 +904,8 @@ export default function App() {
                         </h2>
                         <p className="text-base text-[var(--text-secondary)] leading-[1.85]">
                           {isFr
-                            ? 'Livres, documentaires, photographies téléchargeables en JPG, articles et sites d’éducation : j’explore tous les formats pour comprendre le monde sans m’enfermer dans une seule case.'
-                            : 'Books, documentaries, downloadable JPG photographs, articles, and educational websites—I work across every format to understand the world without locking myself in one box.'}
+                            ? 'Le fact-checking est le fil conducteur de tout ce que je fais. Livres, documentaires, photographies téléchargeables en JPG, articles sourcés et sites d’éducation : j’explore tous les formats pour vérifier les faits et comprendre le monde sans m’enfermer dans une seule case.'
+                            : 'Fact-checking is the thread running through everything I do. Books, documentaries, downloadable JPG photographs, sourced articles, and educational websites—I work across every format to verify the facts and understand the world without locking myself in one box.'}
                         </p>
                         <p className="text-sm sm:text-base text-[var(--text-primary)] leading-[1.9] pt-1">
                           <span className="font-mono text-xs text-[var(--accent)] mr-2">01</span>
@@ -1070,8 +1070,8 @@ export default function App() {
                 </button>
                 <p className="text-sm text-[var(--text-muted)] leading-relaxed max-w-xs">
                   {isFr
-                    ? `Vulgarisateur solo · Photographies originales téléchargeables en JPG, faits vrais, poèmes et voyages.`
-                    : `Solo popularizer · Original downloadable JPG photographs, verified facts, poems, and travels.`}
+                    ? `Fact-checking & vulgarisation solo · Photographies originales téléchargeables en JPG, dossiers vérifiés, documentaires et voyages.`
+                    : `Fact-checking & solo popularization · Original downloadable JPG photographs, verified dossiers, documentaries, and travels.`}
                 </p>
                 <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs font-mono">
                   {pageItems.map((item) => (

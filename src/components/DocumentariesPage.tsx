@@ -131,8 +131,8 @@ export const DocumentariesPage: React.FC<DocumentariesPageProps> = ({ lang }) =>
           <div className="space-y-4 text-base sm:text-[17px] text-[var(--text-secondary)] leading-[1.8]">
             <p>
               {isFr
-                ? 'Tous mes documentaires sont pensés, filmés et racontés sans l’aide de l’intelligence artificielle : du vrai terrain, de vraies épreuves vécues et un regard humain du début à la fin.'
-                : 'Every documentary I make is researched, filmed, and told completely without AI—real fieldwork, real lived difficulties, and a human lens from start to finish.'}
+                ? 'Le fact-checking, c’est mon truc — aussi bien dans mes articles que caméra à la main. Tous mes documentaires sont pensés, filmés et racontés sans l’aide de l’intelligence artificielle : vérifier la réalité sur le terrain derrière les promesses faciles, avec de vraies épreuves vécues et un regard humain du début à la fin.'
+                : 'Fact-checking is my thing—on the page and behind the camera alike. Every documentary I make is researched, filmed, and told completely without AI: checking the real story on the ground behind easy headlines, with lived difficulties and a human lens from start to finish.'}
             </p>
             <p>
               {isFr

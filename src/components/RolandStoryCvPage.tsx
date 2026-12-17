@@ -163,12 +163,12 @@ export const RolandStoryCvPage: React.FC<RolandStoryCvPageProps> = ({
     {
       num: '04',
       icon: BookOpen,
-      titleEn: 'Weave Culture, Science & Truth Together',
-      titleFr: 'Relier la culture, la science et la vérité',
+      titleEn: 'Fact-Check Culture, Science & Truth',
+      titleFr: 'Fact-checker la culture, la science et la vérité',
       proseEn:
-        'Writing free books, making human documentaries, sharing photographs, and writing sourced articles across the topics that shape our world.',
+        'Fact-checking is my thing: verifying claims, sharing sourced articles, making human documentaries without AI, and separating myth from reality across every topic that shapes our world.',
       proseFr:
-        'Écrire des livres gratuits, réaliser des documentaires sans IA, partager des photos et rédiger des dossiers sourcés sur le monde.',
+        'Le fact-checking, c’est mon truc : vérifier les affirmations, partager des dossiers sourcés, réaliser des documentaires sans IA et séparer les mythes du réel.',
       page: 'journal',
       linkEn: 'Journal',
       linkFr: 'Journal'
@@ -225,8 +225,8 @@ export const RolandStoryCvPage: React.FC<RolandStoryCvPageProps> = ({
               </p>
               <p>
                 {isFr
-                  ? 'Je me proclame vulgarisateur solo — entre photographie, livres gratuits, documentaires faits sans IA et articles sourcés — tout en sachant avec humilité qu’avant de revendiquer ces métiers, il faut d’abord être reconnu. Mon rêve est de travailler un jour pour National Geographic ou un équivalent.'
-                  : 'I call myself a solo popularizer—working across photography, free books, human-made documentaries without AI, and sourced essays—knowing with humility that before claiming those titles as a profession, one must first earn recognition. My dream is to one day work for National Geographic or an equivalent.'}
+                  ? 'Le fact-checking, c’est mon truc : vérifier les faits, croiser les sources et démontrer ce qui est vrai avec honnêteté. Je me proclame vulgarisateur solo — entre photographie, fact-checking, documentaires faits sans IA et dossiers sourcés — tout en sachant avec humilité qu’avant de revendiquer ces métiers, il faut d’abord être reconnu. Mon rêve est de travailler un jour pour National Geographic ou un équivalent.'
+                  : 'Fact-checking is my thing: verifying claims, cross-checking sources, and showing what is real with complete honesty. I call myself a solo popularizer—working across photography, fact-checking, human-made documentaries without AI, and sourced dossiers—knowing with humility that before claiming those titles as a profession, one must first earn recognition. My dream is to one day work for National Geographic or an equivalent.'}
               </p>
             </div>
           </div>
@@ -251,8 +251,8 @@ export const RolandStoryCvPage: React.FC<RolandStoryCvPageProps> = ({
                   </p>
                   <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
                     {isFr
-                      ? 'Rester fidèle aux faits vérifiés et parler avec honnêteté de ce que l’on observe comme de ce que l’on apprend encore.'
-                      : 'Stay faithful to verified facts and speak honestly about both what is observed and what is still being learned.'}
+                      ? 'Faire du fact-checking une règle de vie : vérifier les faits, citer ses sources et dire avec une transparence totale ce qui vient de moi et ce qui vient de l’IA.'
+                      : 'Make fact-checking a daily standard: verify the facts, cite reliable sources, and be completely honest about what comes from my own hand and what uses AI.'}
                   </p>
                 </div>
               </div>

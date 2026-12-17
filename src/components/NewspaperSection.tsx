@@ -108,8 +108,8 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
             </h2>
             <p className="text-sm sm:text-base text-[var(--text-secondary)] max-w-3xl mx-auto leading-relaxed">
               {isFr
-                ? 'En toute transparence : ces articles sont un mélange entre l’IA, mes propres connaissances et mes recherches. Les photographies que vous trouverez dans ces dossiers sont des documents historiques très connus issus de sources fiables. En revanche, mes 103 photographies de la galerie sont entièrement les miennes (les poèmes qui les accompagnent sont générés par l’IA ; mes propres poèmes écrits chez moi seront publiés bientôt).'
-                : 'In full transparency: these articles are a blend of AI and my own knowledge and research. The photographs you will find here are well-known historical documents from reliable sources. My 103 photographs in the gallery, however, are entirely my own (the poems paired with them are AI-generated; I will publish my own personal poetry soon).'}
+                ? 'Le fact-checking, c’est mon truc : vérifier les idées reçues et remonter aux sources fiables. En toute transparence, ces articles sont un mélange entre l’IA, mes propres connaissances et mes recherches, et les photographies que vous trouverez dans ces dossiers sont des documents historiques très connus issus de sources fiables. En revanche, mes 103 photographies de la galerie sont entièrement les miennes (les poèmes qui les accompagnent sont générés par l’IA ; mes propres poèmes écrits chez moi seront publiés bientôt).'
+                : 'Fact-checking is my thing: testing common myths and tracing claims back to reliable sources. In full transparency, these articles are a blend of AI and my own knowledge and research, and the photographs you will find here are well-known historical documents from reliable sources. My 103 photographs in the gallery, however, are entirely my own (the poems paired with them are AI-generated; I will publish my own personal poetry soon).'}
             </p>
           </div>
 
@@ -256,8 +256,8 @@ export const NewspaperSection: React.FC<NewspaperSectionProps> = ({
 
                   <h3 className="editorial-headline text-2xl font-bold text-[var(--text-strong)] mb-4">
                     {isFr
-                      ? 'Transparence totale & pouvoir de la connaissance'
-                      : 'Full Honesty & The Power of Knowledge'}
+                      ? 'Fact-checking, transparence & pouvoir de la connaissance'
+                      : 'Fact-Checking, Honesty & The Power of Knowledge'}
                   </h3>
 
                   <p className="text-sm text-[var(--text-secondary)] leading-relaxed mb-4">
